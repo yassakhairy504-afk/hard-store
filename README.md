@@ -1,1 +1,1 @@
-# hard-store
+# Hard-Store

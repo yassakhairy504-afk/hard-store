@@ -1,0 +1,174 @@
+{
+  "welcome": "مرحبًا بكم في واجهة برمجة  Hard Store API",
+  "logs": {
+    "fetch_success": "Logs fetched successfully",
+    "fetch_error": "Error fetching logs"
+  },
+  "auth": {
+    "signup": {
+      "alreadyExists": "هذا البريد الإلكتروني موجود بالفعل",
+      "failed": "فشل التسجيل",
+      "success": "تم التسجيل بنجاح"
+    },
+    "otp": {
+      "notFound": "رمز التحقق غير موجود",
+      "invalid": "رمز التحقق غير صالح",
+      "expired": "انتهت صلاحية رمز التحقق",
+      "tooManyAttempts": "محاولات كثيرة جدًا",
+      "waitingTime": "الرجاء الانتظار {{remainingTime}} دقيقة والمحاولة مرة أخرى",
+      "success": "تم إرسال رمز التحقق بنجاح"
+    },
+    "signIn": {
+      "wrongPassword": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+      "success": "تم تسجيل الدخول بنجاح",
+      "provideEmailOrUsername": "الرجاء تقديم البريد الإلكتروني أو اسم المستخدم",
+      "notProvideEmailOrUsername": "الرجاء تقديم البريد الإلكتروني أو اسم المستخدم"
+    },
+    "signInWithGoogle": {
+      "success": "تم تسجيل الدخول بواسطة جوجل بنجاح",
+      "confirmEmail": "Google الرجاء تاكيد عنوان البريد الإلكتروني قبل تسجيل الدخول بواسطة",
+      "signInUsingEmailPassword": "الرجاء تسجيل الدخول باستخدام البريد الإلكتروني وكلمة المرور"
+    },
+    "forgotPassword": {
+      "alreadyRequest": "لقد طلبت بالفعل إعادة تعيين كلمة المرور",
+      "success": "تم إرسال رمز إعادة تعيين كلمة المرور بنجاح"
+    },
+    "resetPassword": {
+      "notMatch": "كلمات المرور غير متطابقة",
+      "success": "تمت إعادة تعيين كلمة المرور بنجاح",
+      "currentPasswordIncorrect": "كلمة المرور الحالية غير صحيحة"
+    },
+    "token": {
+      "notProvided": "لم يتم توفير الرمز",
+      "invalid": "رمز غير صالح",
+      "expired": "انتهت صلاحية الرمز",
+      "tokenRefreshed": "تم تحديث الرمز بنجاح",
+      "changeCredentials": "انتهت صلاحية الرمز بسبب تغيير بيانات الاعتماد"
+    }
+  },
+  "user": {
+    "notFound": "المستخدم غير موجود",
+    "confirmed": "تم تأكيد البريد الإلكتروني",
+    "emailNotConfirmed": "البريد الإلكتروني غير مؤكد",
+    "alreadyConfirmed": "المستخدم مؤكد بالفعل",
+    "unauthorized": "غير مصرح",
+    "deleted": "الحساب محذوف",
+    "unDeleted": "تم استرجاع المستخدم",
+    "blocked": "تم حظر المستخدم",
+    "cantBlockYourself": "لا يمكنك حظر نفسك",
+    "cantBlockAdmin": "لا يمكنك حظر مسئول",
+    "cantUnBlockYourself": "لا يمكنك إلغاء حظر نفسك",
+    "cantUnBlockAdmin": "لا يمكنك إلغاء حظر مسئول",
+    "cantDeleteYourself": "لا يمكنك حذف نفسك",
+    "cantDeleteAdmin": "لا يمكنك حذف مسئول",
+    "cantUnDeleteYourself": "لا يمكنك إلغاء حذف نفسك",
+    "cantUnDeleteAdmin": "لا يمكنك إلغاء حذف مسئول",
+    "unblocked": "تم إلغاء حظر المستخدم",
+    "alreadyBlocked": "المستخدم محظور بالفعل",
+    "alreadyDeleted": "المستخدم محذوف بالفعل",
+    "updated": "تم تحديث المستخدم بنجاح",
+    "profilePic": {
+      "updated": "تم تحديث صورة الملف الشخصي بنجاح",
+      "deleted": "تم حذف صورة الملف الشخصي بنجاح",
+      "notFound": "لا توجد صورة ملف شخصي للحذف"
+    },
+    "address": {
+      "added": "تمت إضافة العنوان بنجاح",
+      "failed": "فشل إضافة العنوان",
+      "updated": "تم تحديث العنوان بنجاح",
+      "notFound": "لم يتم العثور على العنوان",
+      "notFoundAll": "لم يتم العثور على عناوين",
+      "deleted": "تم حذف العنوان بنجاح",
+      "DefaultAlreadyExists": "العنوان افتراضي بالفعل",
+      "DefaultAddressAlreadyExist": "يوجد عنوان افتراضي بالغعل",
+      "setDefaultSuccess": "تم تعيين العنوان الافتراضي بنجاح"
+    }
+  },
+  "category": {
+    "created": "تم إنشاء الفئة بنجاح",
+    "alreadyExists": "الفئة بهذا الاسم موجودة بالفعل",
+    "updated": "تم تحديث الفئة بنجاح",
+    "deleted": "تم حذف الفئة بنجاح",
+    "notFound": "لم يتم العثور على الفئة",
+    "logo": {
+      "deleted": "تم حذف شعار الفئة بنجاح",
+      "notFound": "لا يوجد شعار فئة لحذفه"
+    }
+  },
+  "subCategory": {
+    "created": "تم إنشاء الفئة الفرعية بنجاح",
+    "alreadyExists": "الفئة الفرعية بهذا الاسم موجودة بالفعل",
+    "updated": "تم تحديث الفئة الفرعية بنجاح",
+    "deleted": "تم حذف الفئة الفرعية بنجاح",
+    "notFound": "لم يتم العثور على الفئة الفرعية",
+    "logo": {
+      "deleted": "تم حذف شعار الفئة الفرعية بنجاح",
+      "notFound": "لا يوجد شعار فرعي لحذفه"
+    }
+  },
+  "product": {
+    "created": "تم إنشاء المنتج بنجاح",
+    "alreadyExists": "المنتج بهذا الاسم موجود بالفعل",
+    "failed": "فشل إنشاء المنتج",
+    "updated": "تم تحديث المنتج بنجاح",
+    "deleted": "تم حذف المنتج بنجاح",
+    "notFound": "لم يتم العثور على المنتج",
+    "thumbnail": {
+      "deleted": "تم حذف صورة المنتج بنجاح",
+      "updated": "تم تحديث صورة المنتج بنجاح",
+      "notFound": "لا توجد صورة منتج للحذف"
+    },
+    "images": {
+      "deleted": "تم حذف الصور بنجاح",
+      "updated": "تم تحديث الصور بتجاح",
+      "notFound": "لا توجد صور للحذف"
+    },
+    "discount": {
+      "created": "تم انشاء الخصم بنجاح",
+      "alreadyExists": "الخصم بهذا الاسم موجود بالفعل",
+      "failed": "فشل انشاء الخصم",
+      "updated": "تم تحديث الخصم بنجاح",
+      "deleted": "تم حذف الخصم بنجاح",
+      "notFound": "لم يتم العثور على الخصم",
+      "invalidDiscountOn": "خصم غير صحيح",
+      "discount>=100": "الخصم يجب ان يكون اقل من او يساوي 100",
+      "finalPrice<=0": "السعر النهائي يجب ان يكون اكبر من او يساوي 0",
+      "discount>=price": "الخصم يجب ان يكون اقل من سعر المنتج",
+      "invalidDateRange": "نطاق التاريخ غير صحيح",
+      "discountTypeRequired": "نوع الخصم مطلوب",
+      "notFoundGroup": "لم يتم العثور على مجموعة الخصم",
+      "notFountProducts": "لم يتم العثور على منتجات للخصم",
+      "noDiscountForGroup": "لا يوجد خصم للمجموعة",
+      "productBelongsToSpecificGroupAndDiscount": "المنتج ينتمي لمجموعة خاصة وخصم, المجموعة: {{group}}"
+    }
+  },
+  "brand": {
+    "created": "تم انشاء العلامة التجارية بنجاح",
+    "alreadyExists": "العلامة التجارية بهذا الاسم موجودة بالفعل",
+    "updated": "تم تحديث العلامة التجارية بنجاح",
+    "deleted": "تم حذف العلامة التجارية بنجاح",
+    "notFound": "لم يتم العثور على العلامة التجارية",
+    "logo": {
+      "deleted": "تم حذف شعار العلامة التجارية بنجاح",
+      "notFound": "لا يوجد شعار علامة تجارية لحذفه"
+    }
+  },
+  "review": {
+    "create": {
+      "success": "Review created successfully",
+      "failed": "Failed to create review"
+    },
+    "updated": "Review updated successfully",
+    "deleted": "Review deleted successfully",
+    "notFound": "Review not found"
+  },
+  "general": {
+    "success": "العملية تمت بنجاح",
+    "somethingWentWrong": "حدث خطأ ما",
+    "notFound": "لم يتم العثور علي شئ",
+    "FailedCreate": "فشل إنشاء {{name}}",
+    "nofilesOrData": "لم يتم توفير ملفات أو بيانات",
+    "noOldImages": "لا يوجد صور قديمة لحذفها",
+    "noNewImages": "لا يوجد صور جديدة لتحميلها"
+  }
+}

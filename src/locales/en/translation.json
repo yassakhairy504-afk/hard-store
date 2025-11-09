@@ -1,0 +1,174 @@
+{
+  "welcome": "Welcome to the Hard Store API interface",
+  "logs": {
+    "fetch_success": "Logs fetched successfully",
+    "fetch_error": "Error fetching logs"
+  },
+  "auth": {
+    "signup": {
+      "alreadyExists": "This email already exists",
+      "failed": "Signup failed",
+      "success": "User signed up successfully"
+    },
+    "otp": {
+      "notFound": "OTP not found",
+      "invalid": "Invalid OTP",
+      "expired": "OTP expired",
+      "tooManyAttempts": "Too many attempts",
+      "waitingTime": "Please wait for {{remainingTime}} minutes and try again",
+      "success": "OTP sent successfully"
+    },
+    "signIn": {
+      "wrongPassword": "Email or password is incorrect",
+      "success": "User signed in successfully",
+      "provideEmailOrUsername": "Please provide email or username",
+      "notProvideEmailOrUsername": "Please provide email or username"
+    },
+    "signInWithGoogle": {
+      "success": "User signed in with Google successfully",
+      "confirmEmail": "Please confirm your email address before signing in with Google",
+      "signInUsingEmailPassword": "Please log in using your email and password"
+    },
+    "forgotPassword": {
+      "alreadyRequest": "You have already requested for password reset",
+      "success": "Password reset email sent successfully"
+    },
+    "resetPassword": {
+      "notMatch": "Passwords do not match",
+      "success": "Password reset successfully",
+      "currentPasswordIncorrect": "Current password is incorrect"
+    },
+    "token": {
+      "notProvided": "Token not provided",
+      "invalid": "Invalid token",
+      "expired": "Token expired",
+      "tokenRefreshed": "Token refreshed successfully",
+      "changeCredentials": "Token expired due to credential change"
+    }
+  },
+  "user": {
+    "notFound": "User not found",
+    "confirmed": "Email confirmed",
+    "emailNotConfirmed": "Email not confirmed",
+    "alreadyConfirmed": "user already confirmed",
+    "unauthorized": "Unauthorized",
+    "deleted": "User deleted",
+    "unDeleted": "User undeleted",
+    "blocked": "User blocked",
+    "cantBlockYourself": "You can't block yourself",
+    "cantBlockAdmin": "You can't block admin",
+    "cantUnBlockYourself": "You can't unblock yourself",
+    "cantUnBlockAdmin": "You can't unblock admin",
+    "cantDeleteYourself": "You can't delete yourself",
+    "cantDeleteAdmin": "You can't delete admin",
+    "cantUnDeleteYourself": "You can't delete yourself",
+    "cantUnDeleteAdmin": "You can't delete admin",
+    "unblocked": "User unblocked",
+    "alreadyBlocked": "user already blocked",
+    "alreadyDeleted": "user already deleted",
+    "updated": "User updated successfully",
+    "profilePic": {
+      "updated": "Profile picture updated successfully",
+      "deleted": "Profile picture deleted successfully",
+      "notFound": "No profile picture to delete"
+    },
+    "address": {
+      "added": "Address added successfully",
+      "failed": "Failed to add address",
+      "updated": "Address updated successfully",
+      "notFound": "Address not found",
+      "notFoundAll": "No addresses found",
+      "deleted": "Address deleted successfully",
+      "DefaultAlreadyExists": "Address is already default",
+      "DefaultAddressAlreadyExist": "Default address already exists",
+      "setDefaultSuccess": "Address set as default successfully"
+    }
+  },
+  "category": {
+    "created": "Category created successfully",
+    "alreadyExists": "Category with this name already exists",
+    "updated": "Category updated successfully",
+    "deleted": "Category deleted successfully",
+    "notFound": "Category not found",
+    "logo": {
+      "deleted": "Category logo deleted successfully",
+      "notFound": "No category logo to delete"
+    }
+  },
+  "subCategory": {
+    "created": "Subcategory created successfully",
+    "alreadyExists": "Subcategory with this name already exists",
+    "updated": "Subcategory updated successfully",
+    "deleted": "Subcategory deleted successfully",
+    "notFound": "Subcategory not found",
+    "logo": {
+      "deleted": "Subcategory logo deleted successfully",
+      "notFound": "No subcategory logo to delete"
+    }
+  },
+  "product": {
+    "created": "Product created successfully",
+    "alreadyExists": "Product with this name already exists",
+    "failed": "Failed to create product",
+    "updated": "Product updated successfully",
+    "deleted": "Product deleted successfully",
+    "notFound": "Product not found",
+    "thumbnail": {
+      "deleted": "Product thumbnail deleted successfully",
+      "updated": "Product thumbnail updated successfully",
+      "notFound": "No product thumbnail to delete"
+    },
+    "images": {
+      "deleted": "Product images deleted successfully",
+      "updated": "Product images updated successfully",
+      "notFound": "No product images to delete"
+    },
+    "discount": {
+      "created": "Discount created successfully",
+      "alreadyExists": "Discount already exists for this {{discountOn}}",
+      "failed": "Failed to create discount",
+      "updated": "Discount updated successfully",
+      "deleted": "Discount deleted successfully",
+      "notFound": "Discount not found",
+      "invalidDiscountOn": "Invalid discount on",
+      "discount>=100": "Discount percentage can't be greater than or equal to 100",
+      "finalPrice<=0": "final price can't be less than or equal to 0",
+      "discount>=price": "Discount can't be greater than product price",
+      "invalidDateRange": "Invalid date range",
+      "discountTypeRequired": "Discount type is required",
+      "notFoundGroup": "Discount group not found",
+      "notFountProducts": "Products for discount not found",
+      "noDiscountForGroup": "No discount for group",
+      "productBelongsToSpecificGroupAndDiscount": "Product belongs to specific group and discount, group: {{group}}"
+    }
+  },
+  "brand": {
+    "created": "Brand created successfully",
+    "alreadyExists": "Brand with this name already exists",
+    "updated": "Brand updated successfully",
+    "deleted": "Brand deleted successfully",
+    "notFound": "Brand not found",
+    "logo": {
+      "deleted": "Brand logo deleted successfully",
+      "notFound": "No brand logo to delete"
+    }
+  },
+  "review": {
+    "create": {
+      "success": "Review created successfully",
+      "failed": "Failed to create review"
+    },
+    "updated": "Review updated successfully",
+    "deleted": "Review deleted successfully",
+    "notFound": "Review not found"
+  },
+  "general": {
+    "success": "Operation successfully completed",
+    "somethingWentWrong": "Something went wrong",
+    "notFound": "Not found",
+    "FailedCreate": "Failed to create {{name}}",
+    "nofilesOrData": "No files or data provided",
+    "noOldImages": "No old images to delete",
+    "noNewImages": "No new images to upload"
+  }
+}
